@@ -26,4 +26,3 @@ I am still learning and curious of any kind if work so do not hestitate to conta
 - `advent_of_code_2026`, mostly in C 🎄
 ## 📫 Contacts
 - [Linkedin](https://www.linkedin.com/in/angele-barzilai/)
-<- abarzila@student.42lyon.fr>
