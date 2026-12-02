@@ -23,6 +23,9 @@ As I am at the end of my common core, **I am actively looking for an internship 
 I am still learning and curious of any kind if work so do not hestitate to contact me on [Linkedin](https://www.linkedin.com/in/angele-barzilai/).    
 ## 👾 My competences
 I mainly code in C, C++, HTML, CSS, JavaScript, GDScript, and Go.    
+I like to work with team mates.    
+I speak english and french.    
+I am curious in fields outside of the code, especially arts and crafts.    
 ## 👩‍💻 I am currently working
 - `ft_transcendence`, the last project of my common core 🍃
 - `advent_of_code_2026`, mostly in C 🎄
